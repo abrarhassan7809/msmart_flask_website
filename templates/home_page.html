@@ -1,0 +1,451 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Home Page
+{% endblock %}
+
+{% block body_content %}
+    <!-- Hero Section -->
+    <header class="hero mt-5">
+        <div class="hero-shape hero-shape-1"></div>
+        <div class="hero-shape hero-shape-2"></div>
+
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <span class="section-badge">Complete Focus on Growth & Strategy</span>
+                    <h1>Scale Your <br><span class="text-gradient">E-Commerce Business</span></h1>
+                    <p class="hero-lead">MSmart helps e-commerce brands grow with proven strategies, smart automation, and performance-driven solutions from store setup to scaling.</p>
+
+                    <div class="d-flex gap-3">
+                        <button class="btn-custom btn-primary-gradient px-5">Grow My Store</button>
+                        <button class="btn-custom glass px-5 text-dark"><i class="ri-store-2-line me-2"></i> View Our Work</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 position-relative">
+                    <div class="hero-img-container">
+                        <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Corporate Team" class="hero-img">
+                    </div>
+
+                    <!-- Floating Cards -->
+                    <div class="floating-card glass-card fc-1">
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="rounded-circle bg-primary bg-opacity-10 p-2 text-primary">
+                                <i class="ri-bar-chart-box-line fs-4"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Growth</h6>
+                                <span class="text-success text-sm">+128%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="floating-card glass-card fc-2">
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="rounded-circle bg-warning bg-opacity-10 p-2 text-warning">
+                                <i class="ri-star-smile-line fs-4"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Success</h6>
+                                <span class="text-muted text-sm">4.9/5.0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="row g-4">
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-4 shadow-sm mb-4" alt="Team">
+                            <div class="about-stat glass-card">
+                                <h3>5+</h3>
+                                <p class="mb-0 text-white-50">Years Experience</p>
+                            </div>
+                        </div>
+                        <div class="col-6 pt-5">
+                            <div class="about-stat glass-card mb-4" style="background: var(--primary);">
+                                <h3 class="text-white">1k+</h3>
+                                <p class="mb-0 text-white-50">Projects Done</p>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-4 shadow-sm" alt="Office">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <img src="/static/images/msmart-logo2.jpeg" class="rounded-pill mb-3" width="120px">
+                    <h2 class="section-title mb-4">Driving E-Commerce Growth With Strategy</h2>
+                    <p class="text-muted mb-4 fs-5">MSmart is built for e-commerce sellers who want real growth. We focus on store optimization, product research, automation, and data-driven strategies that turn traffic into sales.</p>
+
+                    <ul class="list-unstyled mb-5">
+                        <li class="d-flex align-items-center">
+                            <i class="ri-checkbox-circle-fill text-primary fs-4 me-3"></i>
+                            <span class="fs-5 text-dark">E-Commerce Growth Strategy</span>
+                        </li>
+                        <li class="d-flex align-items-center">
+                            <i class="ri-checkbox-circle-fill text-primary fs-4 me-3"></i>
+                            <span class="fs-5 text-dark">Product Research & Winning Listings</span>
+                        </li>
+                        <li class="d-flex align-items-center">
+                            <i class="ri-checkbox-circle-fill text-primary fs-4 me-3"></i>
+                            <span class="fs-5 text-dark">Store Management & Automation</span>
+                        </li>
+                    </ul>
+
+                    <a href="#" class="btn-custom btn-primary-gradient">Learn More About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section bg-white">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">E-Commerce Solutions</span>
+                <h2 class="section-title">Everything You Need to Scale</h2>
+                <p class="text-muted mx-auto" style="max-width: 600px;">We offer a wide range of services to help your business grow and succeed in the digital age.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card shadow-sm border">
+                        <i class="ri-user-settings-line service-icon"></i>
+                        <h4 class="mb-3 fw-bold">Account Management</h4>
+                        <ul>
+                            <li class="text-muted">Account creation</li>
+                            <li class="text-muted">Account verification & validation</li>
+                            <li class="text-muted">Account suspension removal</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card shadow-sm border">
+                        <i class="ri-file-list-3-line service-icon"></i>
+                        <h4 class="mb-3 fw-bold">Listing Optimization</h4>
+                        <ul>
+                            <li class="text-muted">Product listing creation</li>
+                            <li class="text-muted">Listing Optimization for maximum visibility</li>
+                            <li class="text-muted">Product title & description writing</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card shadow-sm border">
+                        <i class="ri-star-smile-line service-icon"></i>
+                        <h4 class="mb-3 fw-bold">Feedback Management</h4>
+                        <ul>
+                            <li class="text-muted">Negative feedback removal</li>
+                            <li class="text-muted">Positive feedback encouragement</li>
+                            <li class="text-muted">Feedback management strategies</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card shadow-sm border">
+                        <i class="ri-bar-chart-2-line service-icon"></i>
+                        <h4 class="mb-3 fw-bold">Sales Boosting</h4>
+                        <ul>
+                            <li class="text-muted">Complete store and design</li>
+                            <li class="text-muted">Sales & marketing strategies</li>
+                            <li class="text-muted">Inventory management</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card shadow-sm border">
+                        <i class="ri-customer-service-2-line service-icon"></i>
+                        <h4 class="mb-3 fw-bold">Order & Customer Support</h4>
+                        <ul>
+                            <li class="text-muted">Order processing & tracking</li>
+                            <li class="text-muted">Customer message handling</li>
+                            <li class="text-muted">Returns & dispute management</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card shadow-sm border">
+                        <i class="ri-line-chart-line service-icon"></i>
+                        <h4 class="mb-3 fw-bold">Product Research & Analysis</h4>
+                        <ul>
+                            <li class="text-muted">Winning product research</li>
+                            <li class="text-muted">Competitor & market analysis</li>
+                            <li class="text-muted">Seasonal & trending products</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Learning Hub</span>
+                <h2 class="section-title">Platform-Focused <span class="text-gradient">Courses</span></h2>
+                <p class="text-muted mx-auto" style="max-width:600px;">
+                    Specialized courses built around the exact platforms we work on — practical, proven, and results-driven.
+                </p>
+            </div>
+
+            <div class="row g-3">
+                <!-- eBay Course -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="event-card glass-card h-100 p-4">
+                        <div class="mb-3 position-relative">
+                            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=600&q=80"
+                                 class="img-fluid rounded-4" alt="eBay Course">
+                            <span class="badge bg-success position-absolute top-0 start-0 m-3">eBay</span>
+                        </div>
+                        <h4 class="fw-bold mb-2">eBay Seller Success</h4>
+                        <p class="text-muted mb-3">
+                            Learn account setup, product sourcing, listing optimization, and scaling eBay stores safely.
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-bold text-success">12 Weeks</span>
+                            <a href="#" class="btn-custom btn-primary-gradient btn-sm">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Etsy Course -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="event-card glass-card h-100 p-4">
+                        <div class="mb-3 position-relative">
+                            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=600&q=80"
+                                 class="img-fluid rounded-4" alt="Etsy Course">
+                            <span class="badge bg-success position-absolute top-0 start-0 m-3">Etsy</span>
+                        </div>
+                        <h4 class="fw-bold mb-2">Etsy Growth Blueprint</h4>
+                        <p class="text-muted mb-3">
+                            Master handmade & POD listings, keyword research, SEO, and brand-focused Etsy scaling.
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-bold text-success">12 Weeks</span>
+                            <a href="#" class="btn-custom btn-primary-gradient btn-sm">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TikTok Shop Course -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="event-card glass-card h-100 p-4">
+                        <div class="mb-3 position-relative">
+                            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=600&q=80"
+                                 class="img-fluid rounded-4" alt="TikTok Shop Course">
+                            <span class="badge bg-warning position-absolute top-0 start-0 m-3">TikTok Shop</span>
+                        </div>
+                        <h4 class="fw-bold mb-2">TikTok Shop Mastery</h4>
+                        <p class="text-muted mb-3">
+                            Learn viral product selection, content strategy, influencer sourcing, and TikTok Shop scaling.
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-bold text-warning">Coming Soon</span>
+<!--                            <a href="#" class="btn-custom btn-primary-gradient btn-sm">Enroll Now</a>-->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Shopify Course -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="event-card glass-card h-100 p-4">
+                        <div class="mb-3 position-relative">
+                            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=600&q=80"
+                                 class="img-fluid rounded-4" alt="Shopify Course">
+                            <span class="badge bg-warning position-absolute top-0 start-0 m-3">Shopify</span>
+                        </div>
+                        <h4 class="fw-bold mb-2">Shopify Conversion System</h4>
+                        <p class="text-muted mb-3">
+                            Build high-converting stores, optimize funnels, automate orders, and scale paid traffic.
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-bold text-warning">Coming Soon</span>
+<!--                            <a href="#" class="btn-custom btn-primary-gradient btn-sm">Enroll Now</a>-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="brands-section border-top border-bottom">
+        <div class="container">
+            <p class="text-center text-muted mb-4 fw-bold small text-uppercase tracking-wide">
+                Platforms We Work With
+            </p>
+
+            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 align-items-center justify-content-center g-4">
+
+                <!-- eBay -->
+                <div class="col">
+                    <div class="brand-item flex-column">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/EBay_logo.svg"
+                             alt="eBay"
+                             class="brand-logo mb-2">
+                        <span class="fw-semibold text-muted">eBay</span>
+                    </div>
+                </div>
+
+                <!-- Etsy -->
+                <div class="col">
+                    <div class="brand-item flex-column">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Etsy_logo.svg/1280px-Etsy_logo.svg.png"
+                             alt="Etsy"
+                             class="brand-logo mb-2">
+                        <span class="fw-semibold text-muted">Etsy</span>
+                    </div>
+                </div>
+
+                <!-- TikTok Shop -->
+                <div class="col">
+                    <div class="brand-item flex-column">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg"
+                             alt="TikTok Shop"
+                             class="brand-logo mb-3">
+                        <span class="fw-semibold text-muted">TikTok Shop</span>
+                    </div>
+                </div>
+
+                <!-- Shopify -->
+                <div class="col">
+                    <div class="brand-item flex-column">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Shopify_logo_2018.svg"
+                             alt="Shopify"
+                             class="brand-logo mb-2">
+                        <span class="fw-semibold text-muted">Shopify</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events-section">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end mb-5">
+                <div>
+                    <span class="section-badge">Recently Events</span>
+                    <h2 class="section-title mb-0">Join Our Conferences</h2>
+                </div>
+                <a href="/events/" class="btn-custom bg-white text-dark border d-none d-md-block shadow-sm">View All Events</a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="event-card glass-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Event" class="event-img">
+                            <div class="event-date">
+                                <span class="event-day">12</span>
+                                <span class="event-month">OCT</span>
+                            </div>
+                        </div>
+                        <div class="event-content">
+                            <span class="badge bg-primary bg-opacity-10 text-primary mb-2">Technology</span>
+                            <h4 class="mb-3">Future Tech Summit 2024</h4>
+                            <p class="text-muted mb-4">Join industry leaders to discuss the future of AI and machine learning.</p>
+                            <a href="#" class="fw-bold text-decoration-none text-primary">Register Now <i class="ri-arrow-right-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="event-card glass-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Event" class="event-img">
+                            <div class="event-date">
+                                <span class="event-day">24</span>
+                                <span class="event-month">NOV</span>
+                            </div>
+                        </div>
+                        <div class="event-content">
+                            <span class="badge bg-secondary bg-opacity-10 text-secondary mb-2">Design</span>
+                            <h4 class="mb-3">Global Design Conference</h4>
+                            <p class="text-muted mb-4">A gathering of creative minds exploring new design trends and methodologies.</p>
+                            <a href="#" class="fw-bold text-decoration-none text-primary">Register Now <i class="ri-arrow-right-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="event-card glass-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Event" class="event-img">
+                            <div class="event-date">
+                                <span class="event-day">08</span>
+                                <span class="event-month">DEC</span>
+                            </div>
+                        </div>
+                        <div class="event-content">
+                            <span class="badge bg-success bg-opacity-10 text-success mb-2">Business</span>
+                            <h4 class="mb-3">Startup Growth Workshop</h4>
+                            <p class="text-muted mb-4">Learn practical strategies for scaling your startup from successful founders.</p>
+                            <a href="#" class="fw-bold text-decoration-none text-primary">Register Now <i class="ri-arrow-right-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Communications Section -->
+    <section class="news-section bg-white">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Leadership</span>
+                <h2 class="section-title">Meet the Minds Behind <span class="text-gradient">MSmart</span></h2>
+                <p class="text-muted mx-auto" style="max-width: 600px;">
+                    Experienced professionals dedicated to scaling e-commerce businesses with strategy and results.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="news-card text-center">
+                        <div class="overflow-hidden rounded-circle mb-3 mx-auto" style="width: 160px; height: 160px;">
+                            <img src="/static/images/ceo-hashim.jpeg" alt="Founder" class="news-img hover-zoom w-100 h-100 object-fit-cover">
+                        </div>
+                        <h4 class="mb-1 fw-bold">Muhammad Hashim</h4>
+                        <p class="text-primary fw-semibold mb-2">Founder & CEO</p>
+                        <p class="text-muted mb-3">
+                            E-commerce strategist with hands-on experience in account management, scaling stores, and automation.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="news-card text-center">
+                        <div class="overflow-hidden rounded-circle mb-3 mx-auto" style="width: 160px; height: 160px;">
+                            <img src="/static/images/mam-maria.jpeg" alt="Co-Founder" class="news-img hover-zoom w-100 h-100 object-fit-cover">
+                        </div>
+                        <h4 class="mb-1 fw-bold">Maria Hashim</h4>
+                        <p class="text-primary fw-semibold mb-2">Co-Founder & Operations Lead</p>
+                        <p class="text-muted mb-3">
+                            Specialist in order management, customer support, and building scalable e-commerce workflows.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="news-card text-center">
+                        <div class="overflow-hidden rounded-circle mb-3 mx-auto" style="width: 160px; height: 160px;">
+                            <img src="/static/images/shahrukh.jpeg" alt="Marketing Head" class="news-img hover-zoom w-100 h-100 object-fit-cover">
+                        </div>
+                        <h4 class="mb-1 fw-bold">Shahrukh Ashraf</h4>
+                        <p class="text-primary fw-semibold mb-2">Head of Growth & Marketing</p>
+                        <p class="text-muted mb-3">
+                            Focused on traffic acquisition, conversion optimization, and scaling sales through smart marketing.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}

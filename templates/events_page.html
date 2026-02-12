@@ -1,0 +1,514 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Events Gallery | MSmart
+{% endblock %}
+
+{% block body_content %}
+    <!-- Photo Gallery -->
+    <section id="past-events" class="py-100 bg-white mt-5" style="background: linear-gradient(135deg, rgba(255,122,0,0.1) 0%, rgba(255,255,255,1) 100%);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Memories</span>
+                <h2 class="section-title">Event <span class="text-gradient">Gallery</span></h2>
+                <p class="text-muted mx-auto" style="max-width: 600px;">
+                    Relive the memorable moments from our past events, conferences, and meetups.
+                </p>
+            </div>
+
+            <div class="row g-4" id="gallery-grid">
+                <!-- Gallery Item 1 -->
+                <div class="col-md-6 col-lg-4" data-category="conference">
+                    <div class="gallery-item position-relative overflow-hidden rounded-4 glass-card">
+                        <img src="https://membership.normgroup.org/sites/default/files/inline-images/1920x794px.png"
+                             alt="Annual Conference 2023" class="img-fluid w-100 gallery-image" style="height: 300px; object-fit: cover;" data-bs-toggle="modal" data-bs-target="#imageModal"
+                             data-image-src="https://membership.normgroup.org/sites/default/files/inline-images/1920x794px.png">
+                        <div class="gallery-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-4 transition-all">
+                            <div class="text-white">
+                                <h5 class="mb-1">Annual Conference 2023</h5>
+                                <p class="text-white-50 small mb-0">December 15, 2023</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="col-md-6 col-lg-4" data-category="workshop">
+                    <div class="gallery-item position-relative overflow-hidden rounded-4 glass-card">
+                        <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                             alt="Workshop Series" class="img-fluid w-100 gallery-image" style="height: 300px; object-fit: cover;">
+                        <div class="gallery-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-4 transition-all">
+                            <div class="text-white">
+                                <h5 class="mb-1">E-Commerce Workshop</h5>
+                                <p class="text-white-50 small mb-0">November 2023</p>
+                            </div>
+                        </div>
+                        <a href="#" class="stretched-link"></a>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="col-md-6 col-lg-4" data-category="networking">
+                    <div class="gallery-item position-relative overflow-hidden rounded-4 glass-card">
+                        <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                             alt="Networking Night" class="img-fluid w-100 gallery-image" style="height: 300px; object-fit: cover;">
+                        <div class="gallery-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-4 transition-all">
+                            <div class="text-white">
+                                <h5 class="mb-1">Entrepreneurs Networking</h5>
+                                <p class="text-white-50 small mb-0">October 28, 2023</p>
+                            </div>
+                        </div>
+                        <a href="#" class="stretched-link"></a>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="col-md-6 col-lg-4" data-category="seminar">
+                    <div class="gallery-item position-relative overflow-hidden rounded-4 glass-card">
+                        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                             alt="Digital Seminar" class="img-fluid w-100 gallery-image" style="height: 300px; object-fit: cover;">
+                        <div class="gallery-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-4 transition-all">
+                            <div class="text-white">
+                                <h5 class="mb-1">Digital Marketing Seminar</h5>
+                                <p class="text-white-50 small mb-0">September 2023</p>
+                            </div>
+                        </div>
+                        <a href="#" class="stretched-link"></a>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="col-md-6 col-lg-4" data-category="conference">
+                    <div class="gallery-item position-relative overflow-hidden rounded-4 glass-card">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                             alt="Tech Summit" class="img-fluid w-100 gallery-image" style="height: 300px; object-fit: cover;">
+                        <div class="gallery-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-4 transition-all">
+                            <div class="text-white">
+                                <h5 class="mb-1">Tech Innovation Summit 2023</h5>
+                                <p class="text-white-50 small mb-0">August 2023</p>
+                            </div>
+                        </div>
+                        <a href="#" class="stretched-link"></a>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="col-md-6 col-lg-4" data-category="workshop">
+                    <div class="gallery-item position-relative overflow-hidden rounded-4 glass-card">
+                        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                             alt="Training Session" class="img-fluid w-100 gallery-image" style="height: 300px; object-fit: cover;">
+                        <div class="gallery-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-4 transition-all">
+                            <div class="text-white">
+                                <h5 class="mb-1">Team Training Session</h5>
+                                <p class="text-white-50 small mb-0">July 2023</p>
+                            </div>
+                        </div>
+                        <a href="#" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section id="upcoming-events" class="py-100">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">What's Next</span>
+                <h2 class="section-title">Upcoming <span class="text-gradient">Events</span></h2>
+                <p class="text-muted mx-auto" style="max-width: 600px;">
+                    Join us at our upcoming events designed for e-commerce professionals and entrepreneurs.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Event 1 -->
+                <div class="col-lg-6" data-category="conference">
+                    <div class="event-card glass-card h-100">
+                        <div class="row g-0 h-100">
+                            <div class="col-md-5 position-relative">
+                                <img src="https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                     alt="E-Commerce Summit" class="event-img h-100 object-fit-cover">
+                                <div class="position-absolute top-0 start-0 m-3">
+                                    <span class="badge bg-primary bg-opacity-90 text-white px-3 py-2">Upcoming</span>
+                                </div>
+                                <div class="position-absolute bottom-0 start-0 m-3">
+                                    <div class="bg-white p-2 rounded-3 shadow-sm">
+                                        <div class="text-center">
+                                            <div class="text-primary fw-bold fs-4">15</div>
+                                            <div class="text-muted small">JAN</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="event-content p-4 d-flex flex-column h-100">
+                                    <div class="mb-3">
+                                        <span class="badge bg-primary bg-opacity-10 text-primary mb-2">Conference</span>
+                                        <h4 class="mb-2">E-Commerce Growth Summit 2024</h4>
+                                        <div class="d-flex align-items-center text-muted mb-3">
+                                            <i class="ri-time-line me-2"></i>
+                                            <span>9:00 AM - 5:00 PM</span>
+                                            <i class="ri-map-pin-line ms-3 me-2"></i>
+                                            <span>Convention Center, Lahore</span>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted flex-grow-1">
+                                        Join industry leaders for a day of insights, strategies, and networking focused
+                                        on scaling e-commerce businesses in the current market.
+                                    </p>
+                                    <div class="mt-4 pt-3 border-top">
+                                        <div class="row align-items-center">
+                                            <div class="col">
+                                                <div class="d-flex align-items-center">
+                                                    <div class="avatar-group me-3">
+                                                        <div class="avatar avatar-sm rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center">
+                                                            <i class="ri-user-line"></i>
+                                                        </div>
+                                                        <div class="avatar avatar-sm rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center">
+                                                            <i class="ri-user-line"></i>
+                                                        </div>
+                                                        <div class="avatar avatar-sm rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center">
+                                                            <i class="ri-user-line"></i>
+                                                        </div>
+                                                        <div class="avatar avatar-sm rounded-circle bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center">
+                                                            <span class="small">+45</span>
+                                                        </div>
+                                                    </div>
+                                                    <span class="text-muted small">48 attending</span>
+                                                </div>
+                                            </div>
+                                            <div class="col-auto mt-3">
+                                                <a href="#" class="btn-custom btn-primary-gradient btn-sm">Register Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="col-lg-6" data-category="workshop">
+                    <div class="event-card glass-card h-100">
+                        <div class="row g-0 h-100">
+                            <div class="col-md-5 position-relative">
+                                <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                     alt="Shopify Workshop" class="event-img h-100 object-fit-cover">
+                                <div class="position-absolute top-0 start-0 m-3">
+                                    <span class="badge bg-warning bg-opacity-90 text-white px-3 py-2">Limited Seats</span>
+                                </div>
+                                <div class="position-absolute bottom-0 start-0 m-3">
+                                    <div class="bg-white p-2 rounded-3 shadow-sm">
+                                        <div class="text-center">
+                                            <div class="text-primary fw-bold fs-4">22</div>
+                                            <div class="text-muted small">JAN</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="event-content p-4 d-flex flex-column h-100">
+                                    <div class="mb-3">
+                                        <span class="badge bg-warning bg-opacity-10 text-warning mb-2">Workshop</span>
+                                        <h4 class="mb-2">Advanced Shopify Optimization</h4>
+                                        <div class="d-flex align-items-center text-muted mb-3">
+                                            <i class="ri-time-line me-2"></i>
+                                            <span>2:00 PM - 6:00 PM</span>
+                                            <i class="ri-map-pin-line ms-3 me-2"></i>
+                                            <span>MSmart Office, Islamabad</span>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted flex-grow-1">
+                                        Hands-on workshop covering advanced Shopify optimization techniques,
+                                        conversion rate optimization, and automation strategies.
+                                    </p>
+                                    <div class="mt-4 pt-3 border-top">
+                                        <div class="row align-items-center">
+                                            <div class="col">
+                                                <div class="d-flex align-items-center">
+                                                    <div class="avatar-group me-3">
+                                                        <div class="avatar avatar-sm rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center">
+                                                            <i class="ri-user-line"></i>
+                                                        </div>
+                                                        <div class="avatar avatar-sm rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center">
+                                                            <i class="ri-user-line"></i>
+                                                        </div>
+                                                        <div class="avatar avatar-sm rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center">
+                                                            <i class="ri-user-line"></i>
+                                                        </div>
+                                                        <div class="avatar avatar-sm rounded-circle bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center">
+                                                            <span class="small">+12</span>
+                                                        </div>
+                                                    </div>
+                                                    <span class="text-muted small">32 attending</span>
+                                                </div>
+                                            </div>
+                                            <div class="col-auto mt-3">
+                                                <a href="#" class="btn-custom btn-primary-gradient btn-sm">Register Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="col-lg-6" data-category="networking">
+                    <div class="event-card glass-card h-100">
+                        <div class="row g-0 h-100">
+                            <div class="col-md-5 position-relative">
+                                <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                     alt="Networking Night" class="event-img h-100 object-fit-cover">
+                                <div class="position-absolute bottom-0 start-0 m-3">
+                                    <div class="bg-white p-2 rounded-3 shadow-sm">
+                                        <div class="text-center">
+                                            <div class="text-primary fw-bold fs-4">28</div>
+                                            <div class="text-muted small">JAN</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="event-content p-4 d-flex flex-column h-100">
+                                    <div class="mb-3">
+                                        <span class="badge bg-success bg-opacity-10 text-success mb-2">Networking</span>
+                                        <h4 class="mb-2">E-Commerce Entrepreneurs Night</h4>
+                                        <div class="d-flex align-items-center text-muted mb-3">
+                                            <i class="ri-time-line me-2"></i>
+                                            <span>7:00 PM - 10:00 PM</span>
+                                            <i class="ri-map-pin-line ms-3 me-2"></i>
+                                            <span>Royal Palm, Karachi</span>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted flex-grow-1">
+                                        An exclusive networking event for e-commerce entrepreneurs to connect,
+                                        share experiences, and explore collaboration opportunities.
+                                    </p>
+                                    <div class="mt-4 pt-3 border-top">
+                                        <div class="row align-items-center">
+                                            <div class="col">
+                                                <div class="d-flex align-items-center">
+                                                    <div class="avatar-group me-3">
+                                                        <div class="avatar avatar-sm rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center">
+                                                            <i class="ri-user-line"></i>
+                                                        </div>
+                                                        <div class="avatar avatar-sm rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center">
+                                                            <i class="ri-user-line"></i>
+                                                        </div>
+                                                        <div class="avatar avatar-sm rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center">
+                                                            <i class="ri-user-line"></i>
+                                                        </div>
+                                                        <div class="avatar avatar-sm rounded-circle bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center">
+                                                            <span class="small">+28</span>
+                                                        </div>
+                                                    </div>
+                                                    <span class="text-muted small">40 attending</span>
+                                                </div>
+                                            </div>
+                                            <div class="col-auto mt-3">
+                                                <a href="#" class="btn-custom btn-primary-gradient btn-sm">Register Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 4 -->
+                <div class="col-lg-6" data-category="seminar">
+                    <div class="event-card glass-card h-100">
+                        <div class="row g-0 h-100">
+                            <div class="col-md-5 position-relative">
+                                <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                     alt="Digital Marketing Seminar" class="event-img h-100 object-fit-cover">
+                                <div class="position-absolute bottom-0 start-0 m-3">
+                                    <div class="bg-white p-2 rounded-3 shadow-sm">
+                                        <div class="text-center">
+                                            <div class="text-primary fw-bold fs-4">05</div>
+                                            <div class="text-muted small">FEB</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="event-content p-4 d-flex flex-column h-100">
+                                    <div class="mb-3">
+                                        <span class="badge bg-info bg-opacity-10 text-info mb-2">Seminar</span>
+                                        <h4 class="mb-2">Digital Marketing for E-Commerce</h4>
+                                        <div class="d-flex align-items-center text-muted mb-3">
+                                            <i class="ri-time-line me-2"></i>
+                                            <span>10:00 AM - 1:00 PM</span>
+                                            <i class="ri-map-pin-line ms-3 me-2"></i>
+                                            <span>Virtual Event</span>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted flex-grow-1">
+                                        Learn effective digital marketing strategies specifically tailored for
+                                        e-commerce businesses to increase visibility and sales.
+                                    </p>
+                                    <div class="mt-4 pt-3 border-top">
+                                        <div class="row align-items-center">
+                                            <div class="col">
+                                                <div class="d-flex align-items-center">
+                                                    <div class="avatar-group me-3">
+                                                        <div class="avatar avatar-sm rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center">
+                                                            <i class="ri-user-line"></i>
+                                                        </div>
+                                                        <div class="avatar avatar-sm rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center">
+                                                            <i class="ri-user-line"></i>
+                                                        </div>
+                                                        <div class="avatar avatar-sm rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center">
+                                                            <i class="ri-user-line"></i>
+                                                        </div>
+                                                        <div class="avatar avatar-sm rounded-circle bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center">
+                                                            <span class="small">+35</span>
+                                                        </div>
+                                                    </div>
+                                                    <span class="text-muted small">65 attending</span>
+                                                </div>
+                                            </div>
+                                            <div class="col-auto mt-3">
+                                                <a href="#" class="btn-custom btn-primary-gradient btn-sm">Register Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-100" style="background: linear-gradient(135deg, rgba(255,122,0,0.05) 0%, rgba(255,255,255,1) 100%);">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-3 col-6 text-center">
+                    <div class="glass-card p-4 rounded-4">
+                        <i class="ri-calendar-event-line fs-1 text-primary mb-3"></i>
+                        <h2 class="fw-bold text-gradient">50+</h2>
+                        <p class="text-muted mb-0">Events Organized</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 text-center">
+                    <div class="glass-card p-4 rounded-4">
+                        <i class="ri-group-line fs-1 text-primary mb-3"></i>
+                        <h2 class="fw-bold text-gradient">5,000+</h2>
+                        <p class="text-muted mb-0">Participants</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 text-center">
+                    <div class="glass-card p-4 rounded-4">
+                        <i class="ri-map-pin-line fs-1 text-primary mb-3"></i>
+                        <h2 class="fw-bold text-gradient">15+</h2>
+                        <p class="text-muted mb-0">Cities Covered</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 text-center">
+                    <div class="glass-card p-4 rounded-4">
+                        <i class="ri-camera-line fs-1 text-primary mb-3"></i>
+                        <h2 class="fw-bold text-gradient">2,500+</h2>
+                        <p class="text-muted mb-0">Photos & Memories</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-100 bg-white">
+        <div class="container">
+            <div class="glass-card rounded-5 p-5 text-center" style="background: linear-gradient(135deg, var(--primary), var(--secondary));">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <h2 class="text-white mb-4">Want to Host or Sponsor an Event?</h2>
+                        <p class="text-white-75 mb-5 fs-5">
+                            We're always looking for partners and sponsors for our events.
+                            Let's create something amazing together.
+                        </p>
+                        <div class="d-flex gap-3 justify-content-center">
+                            <a href="#" class="btn-custom bg-white text-dark px-5">
+                                <i class="ri-mail-line me-2"></i>Contact Us
+                            </a>
+                            <a href="#" class="btn-custom bg-dark text-white px-5">
+                                <i class="ri-phone-line me-2"></i>Call Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Modal -->
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content glass-card border-0 overflow-hidden">
+                <div class="modal-header border-0 pb-0 position-absolute top-0 end-0 z-3">
+                    <button type="button" class="btn-close bg-white p-3 rounded-circle shadow-sm" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-0 position-relative">
+                    <div class="row g-0">
+                        <div class="col-lg-12">
+                            <div class="modal-image-container position-relative" style="min-height: 80vh;">
+                                <img id="modalImage" src="" alt="" class="img-fluid w-100 h-100 object-fit-contain p-4">
+                                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                    <div class="spinner-border text-primary" id="imageSpinner" role="status">
+                                        <span class="visually-hidden">Loading...</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    // Event filtering functionality
+    document.addEventListener('DOMContentLoaded', function() {
+        const filterButtons = document.querySelectorAll('[data-filter]');
+        const events = document.querySelectorAll('[data-category]');
+        const galleryItems = document.querySelectorAll('#gallery-grid [data-category]');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const filter = this.getAttribute('data-filter');
+
+                // Update active button
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+
+                // Filter events
+                events.forEach(event => {
+                    if (filter === 'all' || event.getAttribute('data-category') === filter) {
+                        event.style.display = 'block';
+                    } else {
+                        event.style.display = 'none';
+                    }
+                });
+
+                // Filter gallery items
+                galleryItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    });
+</script>
+{% endblock %}
